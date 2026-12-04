@@ -1,0 +1,33 @@
+
+    <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="frame" ><img class="pop-colorful-retro" src="img/pop-colorful-retro-90s-style-260nw-2796786323-1.png" />
+<div class="rectangle" ></div>
+<div class="EVENTIFY-POSTER" >EVENTIFY -2026&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; POSTER PAINTING&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ABOUT</div>
+<div class="NAME-REGISTER-NUMBER" >❤️ NAME:<br/>❤️REGISTER NUMBER:<br/>❤️TIME:</div>
+<div class="text-wrapper" >REGISTER NOW</div>
+<div class="div" >DURATION-1 HR</div>
+<div class="text" ></div>
+<div class="text-2" ></div>
+<div class="VENUE-HR-MALL" >&nbsp;&nbsp;VENUE-HR MALL&nbsp;&nbsp;&nbsp;&nbsp;CONTACT-DETAIL</div></div>
+<script>
+document.addEventListener('click', function (e) {
+  var el = e.target;
+  while (el && el !== document.body) {
+    if (el.textContent.trim() === 'REGISTER NOW') {
+      window.location.href = 'success.html';
+      return;
+    }
+    el = el.parentElement;
+  }
+});
+</script>
+</body>
+</html>

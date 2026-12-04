@@ -1,0 +1,112 @@
+.frame {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 100%;
+  min-width: 1252px;
+  min-height: 850px;
+  position: relative;
+}
+
+.frame .pop-colorful-retro {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1252px;
+  height: 850px;
+  aspect-ratio: 1.65;
+  object-fit: cover;
+}
+
+.frame .rectangle {
+  position: absolute;
+  top: 303px;
+  left: 291px;
+  width: 569px;
+  height: 134px;
+  background-color: #e1a7e4;
+}
+
+.frame .EVENTIFY-POSTER {
+  position: absolute;
+  top: 41px;
+  left: 28px;
+  font-family: "Irish Grover-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .NAME-REGISTER-NUMBER {
+  position: absolute;
+  top: 329px;
+  left: 28px;
+  width: 312px;
+  font-family: "Irish Grover-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper {
+  position: absolute;
+  top: 364px;
+  left: 402px;
+  font-family: "Irish Grover-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .div {
+  position: absolute;
+  top: 790px;
+  left: 44px;
+  font-family: "Irish Grover-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text {
+  position: absolute;
+  top: 813px;
+  left: 382px;
+  font-family: "Irish Grover-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-2 {
+  position: absolute;
+  top: 826px;
+  left: 403px;
+  font-family: "Irish Grover-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .VENUE-HR-MALL {
+  position: absolute;
+  top: 791px;
+  left: 421px;
+  font-family: "Irish Grover-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
